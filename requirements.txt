@@ -1,0 +1,7 @@
+mlx-vlm
+mlx
+transformers>=4.45.0
+huggingface_hub
+pillow
+pandas
+numpy

@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Large model raw weights and MLX-converted weights
+PaddleOCR-VL-1.6-raw/
+PaddleOCR-VL-1.6-mlx/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+.cache/
+
+# User/OS generated files
+.DS_Store
+test_ocr.png
